@@ -15,9 +15,10 @@ const groups = [
     key: "ProfessionalProjects",
     title: "Professional Projects",
     children: [
-      { key: "GoblinGetaway", title: "Goblin Getaway" },
       { key: "Locomoto", title: "Locomoto" },
+      { key: "RefundThisGame", title: "Refund This Game" },
       { key: "Receiver2", title: "Receiver 2" },
+      { key: "GoblinGetaway", title: "Goblin Getaway" },
     ],
   },
   { key: "MultiProgrammer", title: "Team Projects (Multi-Programmer)" },
@@ -115,20 +116,6 @@ function Projects() {
         >
           Released and announced titles from professional game development work.
         </p>
-              <Row id="GoblinGetaway" style={{ justifyContent: "center", paddingBottom: "20px"}}>
-                  <LargeProjectCards
-              videoTitle = "Goblin Getaway"
-              videoLink = "https://www.youtube.com/embed/Nrnvey4fs1s"
-              videoHeight = "720"
-              videoWidth = "1280"
-              title=<a href="https://store.steampowered.com/app/4193660/Goblin_Getaway/" target="_blank" rel="noreferrer" className="purple bold-link">Goblin Getaway</a>
-              description = <h6 style={{lineHeight:1.5}}>
-                <i className="purple bold-link">Oct 2025 - Now</i><br></br>
-                      My contribution:<br></br>· Working across gameplay features, game systems, and development tools for Goblin Getaway as the project continues production with the team.
-                      <br></br>· A more detailed breakdown of my work will be added here later, once more of the project can be shown publicly.
-              </h6>
-            />
-        </Row>
               <Row id="Locomoto" style={{ justifyContent: "center", paddingBottom: "20px"}}>
                   <LargeProjectCards
                       
@@ -142,6 +129,27 @@ function Projects() {
                 <i className="purple bold-link">Feb 2023 - Aug 2025</i><br></br>
                       My contribution:<br></br>· See <a href="/#/Locomoto" className="purple bold-link">Locomoto</a></h6>  
             />
+        </Row>
+        <Row id="RefundThisGame" style={{ justifyContent: "center", paddingBottom: "20px" }}>
+          <LargeProjectCards
+            videoTitle="Refund This Game - Announcement Trailer"
+            videoLink="https://www.youtube.com/embed/8W9cAzl_TpQ"
+            videoHeight="720"
+            videoWidth="1280"
+            title={
+              <a href="https://store.steampowered.com/app/5070190/Refund_This_Game/" target="_blank" rel="noreferrer" className="purple bold-link">
+                Refund This Game
+              </a>
+            }
+            description={
+              <h6 style={{ lineHeight: 1.5 }}>
+                <i className="purple bold-link">Jul 2026 - Nov 2026</i><br />
+                My contribution:<br />
+                &middot; Worked on the game from prototype to release, implementing various gameplay features, including animations, obstacles, and enemies.<br />
+                &middot; Implemented the game's settings system, handled Simplified Chinese localization, and helped promote the game in the Chinese market.
+              </h6>
+            }
+          />
         </Row>
               <Row id="Receiver2" style={{ justifyContent: "center", paddingBottom: "20px"}}>
                   <LargeProjectCards
@@ -157,6 +165,20 @@ function Projects() {
                 My contribution: <br></br>· Implemented new game features, and resolved 20+ miscellaneous game bugs/issues, most of which can be found in this
                   <a href="https://store.steampowered.com/news/app/1129310/view/3019092467758679460" className= "purple bold-link"> game update information </a>.
                   <br></br>· Paired with another programmer to prototype new weapon variants and map layouts in Unity.</h6>  
+            />
+        </Row>
+              <Row id="GoblinGetaway" style={{ justifyContent: "center", paddingBottom: "20px"}}>
+                  <LargeProjectCards
+              videoTitle = "Goblin Getaway"
+              videoLink = "https://www.youtube.com/embed/Nrnvey4fs1s"
+              videoHeight = "720"
+              videoWidth = "1280"
+              title=<a href="https://store.steampowered.com/app/4193660/Goblin_Getaway/" target="_blank" rel="noreferrer" className="purple bold-link">Goblin Getaway</a>
+              description = <h6 style={{lineHeight:1.5}}>
+                <i className="purple bold-link">Oct 2025 - Now</i><br></br>
+                      My contribution:<br></br>· Working across gameplay features, game systems, and development tools for Goblin Getaway as the project continues production with the team.
+                      <br></br>· A more detailed breakdown of my work will be added here later, once more of the project can be shown publicly.
+              </h6>
             />
         </Row>
         {/* ===================== */}

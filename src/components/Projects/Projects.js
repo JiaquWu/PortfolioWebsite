@@ -184,8 +184,9 @@ function Projects() {
 <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
   <Col md={4} className="project-card">
 <ProjectCard
-videoTitle="Roots of Ruin Trailer"
-videoLink=""
+videoTitle="Roots of Ruin - Trailer"
+videoLink="https://www.youtube.com/embed/VxjMCuGl4c4"
+demoLink="https://futuregames.itch.io/roots-of-ruin"
 videoHeight="213"
 videoWidth="100%"
 title="Roots of Ruin"

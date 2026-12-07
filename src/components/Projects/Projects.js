@@ -145,7 +145,7 @@ function Projects() {
               <h6 style={{ lineHeight: 1.5 }}>
                 <i className="purple bold-link">Jul 2026 - Nov 2026</i><br />
                 My contribution:<br />
-                &middot; Worked on the game from prototype to release, implementing various gameplay features, including animations, obstacles, and enemies.<br />
+                &middot; Worked on the game from prototype to release, contributing to the core gameplay and implementing various features, including animations, obstacles, and enemy behavior.<br />
                 &middot; Implemented the game's settings system, handled Simplified Chinese localization, and helped promote the game in the Chinese market.
               </h6>
             }
